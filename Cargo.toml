@@ -2,6 +2,7 @@
 name = "barstack"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
 description = "Group taskbar icons into stacks that pop up, with a CLI for agents"
 
 [dependencies]

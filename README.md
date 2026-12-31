@@ -43,3 +43,7 @@ focus hay chuột. Hãy thử giao diện theo cách này thay vì mở app trê
 
 `BARSTACK_HOME=<thư mục>` chạy một bản tách biệt để thử. `cargo run --release --example dev -- shot <thư mục>` xuất giao
 diện ra PNG, `-- bench warp` đo tốc độ và RAM.
+
+## Giấy phép
+
+[MIT](LICENSE)
